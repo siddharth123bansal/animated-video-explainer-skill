@@ -1,0 +1,13 @@
+{
+  "url": "example-app/index.html",
+  "size": [1100, 1166],
+  "allow": [],
+  "steps": [
+    { "shot": "day", "boxes": { "add": "#add", "table": "#table" } },
+    { "click": "#add", "shot": "form", "boxes": { "dialog": "#dialog", "customer": "#customer", "slot": "#slot5", "save": "#save" } },
+    { "eval": "pickCustomer()", "shot": "name" },
+    { "click": "#slot5", "shot": "time" },
+    { "click": "#save", "shot": "saved", "boxes": { "row": "#new" } },
+    { "eval": "remind()", "shot": "reminded", "boxes": { "row": "#new", "table": "#table" } }
+  ]
+}

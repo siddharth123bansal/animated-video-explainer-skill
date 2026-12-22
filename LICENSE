@@ -1,0 +1,76 @@
+PROPRIETARY LICENSE - ALL RIGHTS RESERVED
+
+Copyright (c) 2026 Siddharth Bansal (https://github.com/siddharth123bansal)
+
+"Software" means everything in this repository: the skill instructions, the
+reference guides, the template, the source code and all other files.
+"Licensor" means the copyright holder named above.
+
+This is not an open source license. The Software is owned by the Licensor.
+Every right that is not expressly granted below is reserved.
+
+1. WHAT YOU MAY DO
+
+   You may, free of charge:
+
+   a. read the Software;
+   b. install and run complete, unchanged copies of it on devices you control;
+   c. let the Software copy its "template" folder into a separate project, and
+      edit that project copy, only as needed to make your own videos.
+
+   The videos you make this way are yours. The Licensor claims no ownership of
+   them, or of the scripts, recordings and brand material you supply.
+
+2. WHAT YOU MAY NOT DO
+
+   Without prior written permission from the Licensor, you may not:
+
+   a. change, adapt, translate or create derivative works of the Software,
+      except for project copies under section 1(c);
+   b. publish, share, distribute, sublicense, sell, rent or re-upload the
+      Software or a project copy, in whole or in part, changed or unchanged;
+   c. offer the Software, or a product or service built from its files, to
+      others under any name;
+   d. remove or alter this license or any copyright notice.
+
+3. NO CONTRIBUTIONS OR CHANGES TO THIS REPOSITORY
+
+   Only the Licensor, and people the Licensor has authorised in writing, may
+   push commits, branches or tags to this repository, or merge, edit or delete
+   anything in it. Outside contributions are not accepted. Being able to view
+   the repository does not give permission to change it.
+
+4. HOSTING SERVICES
+
+   If the Software is made public on a hosting service such as GitHub, that
+   service's terms may let its users view and fork the repository within the
+   service. This license grants nothing beyond what those terms require, and
+   section 2 applies to every fork.
+
+5. THIRD-PARTY SOFTWARE
+
+   Packages, fonts, models and services that the Software downloads or uses,
+   such as Remotion and React, belong to their owners and are covered by their
+   own licenses. You are responsible for following them.
+
+6. TERMINATION
+
+   Your permission under section 1 ends automatically if you break any term of
+   this license. You must then stop using the Software and delete every copy
+   you hold, including project copies. Finished videos may be kept.
+
+7. NO WARRANTY
+
+   THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+   IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+   FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT.
+
+8. LIMITATION OF LIABILITY
+
+   TO THE EXTENT THE LAW ALLOWS, THE LICENSOR IS NOT LIABLE FOR ANY CLAIM,
+   DAMAGES OR OTHER LIABILITY ARISING FROM THE SOFTWARE OR ITS USE.
+
+9. PERMISSION
+
+   To ask for any right not granted here, contact the Licensor through the
+   GitHub profile above.

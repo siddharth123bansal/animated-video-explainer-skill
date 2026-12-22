@@ -1,0 +1,86 @@
+{
+  "_about": "SAMPLE ONLY: a made-up product that shows the format. Replace every part: product, look, cast, voices, music, sets and scenes all come from the user's script.",
+  "product": { "name": "Acme Slots", "url": "acmeslots.example", "cta": "Try it free today", "logo": "" },
+  "file": "acme-slots-video",
+  "language": "en",
+  "look": { "primary": "#0E8F8A", "dark": "#0B2C3D", "accent": "#FFB38A", "ink": "#10222E", "paper": "#FFF6EE", "good": "#1FA971", "bad": "#E5484D" },
+  "say": { "Acme Slots": "Acme Slots" },
+  "confusions": ["Acne Slots", "Acme Slats", "Acme Lots"],
+  "cast": {
+    "owner": {
+      "who": "Runs a small salon. Late 30s, quick, proud of a full day.",
+      "from": "Says 'fully booked' and reacts to the empty chairs",
+      "look": { "skin": "#C98A5E", "shade": "#A96C45", "hair": "#2B1B17", "hairStyle": "bob", "earrings": "#FFB38A", "top": "apron", "topColor": "#F4E6D8", "topAccent": "#0E8F8A", "headWidth": 0.95, "build": 0.94 },
+      "voice": { "describe": "Native English. Female, late 30s. Studio quality. Persona: busy salon owner. Emotion: bright and quick, drops to disbelief. Conversational pacing.", "guide": "en-US-AriaNeural", "id": "", "name": "" }
+    },
+    "helper": {
+      "who": "Assistant at the front desk. Early 20s, hesitant.",
+      "from": "Asks how many people actually came",
+      "look": { "skin": "#F0C29C", "shade": "#D49C74", "hair": "#6B3F22", "hairStyle": "curly", "glasses": "round", "top": "tee", "topColor": "#FFB38A", "topAccent": "#0B2C3D", "sleeves": "short", "headWidth": 0.98, "build": 0.9 },
+      "voice": { "describe": "Native English. Male, early 20s. Studio quality. Persona: shy front-desk assistant. Emotion: nervous, careful. Slightly slow pacing.", "guide": "en-US-GuyNeural", "id": "", "name": "" }
+    },
+    "narrator": {
+      "who": "Off-screen voice that explains the product.",
+      "from": "The product lines have no character in them",
+      "look": null,
+      "voice": { "describe": "Native English. Female, 30s. Studio quality. Persona: friendly product guide. Emotion: calm and sure. Relaxed pacing.", "guide": "en-GB-SoniaNeural", "id": "", "name": "" }
+    }
+  },
+  "sets": { "salon": { "wall": "#F9DCC6", "wallLow": "#F3C5A6", "trim": "#B56B4A", "wood": "#9A5B3C", "woodDark": "#6E3D28", "sky": "#A9DDEB", "light": "#FFF3DC" } },
+  "music": { "key": "F", "seed": 11, "bpm": { "bright": 122, "tense": 74, "upbeat": 102, "warm": 88 }, "lead": "marimba", "percussion": "kit" },
+  "scenes": [
+    {
+      "id": "Hook", "kind": "scene", "in": "none", "lead": 0.1, "hold": 0.7, "ambience": "",
+      "music": [["bright", "start"], ["silence", "hit"], ["tense", "hit+0.6"]],
+      "lines": [
+        { "id": "h1", "who": "owner", "mood": "excited", "text": "Fully booked! Twenty customers!", "after": 0.35 },
+        { "id": "h2", "who": "helper", "mood": "nervous", "text": "But how many actually came?", "after": 0.4 },
+        { "id": "h3", "who": "owner", "mood": "shocked", "text": "Only twelve?!", "after": 0.5 }
+      ],
+      "marks": { "burst": "h1@twenty", "ask": "h2.start-0.1", "hit": "h3.start-0.28", "sink": "h3.end" },
+      "sfx": [["pop", "burst", 0.4], ["whoosh", "ask", 0.2], ["scratch", "hit-0.12", 0.6], ["boom", "hit", 0.5]]
+    },
+    {
+      "id": "Problem", "kind": "scene", "in": "left", "lead": 0.45, "hold": 0.6, "ambience": "room", "music": "tense",
+      "lines": [
+        { "id": "p1", "who": "owner", "mood": "sad", "text": "Eight chairs sat empty.", "after": 0.5 },
+        { "id": "p2", "who": "owner", "mood": "tired", "text": "Nobody called. Nobody cancelled.", "after": 0.5 }
+      ],
+      "marks": { "title": "p1@empty", "phone": "p2.start" },
+      "sfx": [["thud", "title", 0.4]]
+    },
+    {
+      "id": "Demo", "kind": "demo", "in": "iris", "lead": 0.55, "hold": 0.8, "music": "upbeat",
+      "lines": [
+        { "id": "d1", "who": "narrator", "mood": "calm", "text": "With Acme Slots, just add the booking." },
+        { "id": "d2", "who": "narrator", "mood": "calm", "text": "Pick the customer, then the time." },
+        { "id": "d3", "who": "narrator", "mood": "pleased", "text": "The reminder goes out by itself." },
+        { "id": "d4", "who": "narrator", "mood": "warm", "text": "And your whole day stays on one screen." }
+      ],
+      "marks": {},
+      "sfx": [],
+      "demo": {
+        "heading": { "num": "1", "word": "Booking", "arrow": true },
+        "chips": ["Booked", "Reminded", "On screen"],
+        "note": "Demo data",
+        "screens": ["day", "form", "name", "time", "saved", "reminded"]
+      },
+      "steps": [
+        { "id": "add", "line": "d1", "screen": "day", "card": { "kind": "step", "n": "1", "text": "Add booking" }, "do": [{ "click": "add", "atLine": "end-0.3" }] },
+        { "id": "fill", "line": "d2", "screen": "form", "cam": { "on": "dialog", "zoom": 1.2 }, "card": { "kind": "step", "n": "2", "text": "Name and time" }, "do": [{ "click": "customer", "screen": "name" }, { "click": "slot", "screen": "time" }] },
+        { "id": "save", "cam": { "on": "table", "zoom": 0.95 }, "card": { "kind": "step", "n": "3", "text": "Save" }, "do": [{ "click": "save", "screen": "saved", "chip": 0 }] },
+        { "id": "remind", "line": "d3", "screen": "saved", "cam": { "on": "row", "zoom": 0.95 }, "card": { "kind": "change", "label": "Reminder", "from": "Waiting", "to": "Sent" }, "do": [{ "screen": "reminded", "ring": "row", "chip": 1, "flip": true, "atLine": "end-0.4" }] },
+        { "id": "all", "line": "d4", "screen": "reminded", "enter": true, "cam": { "on": "table", "zoom": 0.95 }, "card": { "kind": "amount", "label": "Bookings today", "to": "6 of 6" }, "do": [{ "ring": "table", "chip": 2 }] }
+      ]
+    },
+    {
+      "id": "End", "kind": "end", "in": "iris", "lead": 0.35, "hold": 1.6, "music": "upbeat",
+      "lines": [
+        { "id": "e1", "who": "narrator", "mood": "confident", "text": "Acme Slots.", "after": 0.45 },
+        { "id": "e2", "who": "narrator", "mood": "warm", "text": "Try it free today." }
+      ],
+      "marks": { "cta": "e2.start" },
+      "sfx": [["tick", "cta", 0.3]]
+    }
+  ]
+}

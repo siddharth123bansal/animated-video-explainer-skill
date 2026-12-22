@@ -1,0 +1,9 @@
+node_modules
+.venv
+.cache
+out
+audio/clips
+audio/takes
+public/audio
+src/timeline.json
+__pycache__
